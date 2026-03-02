@@ -1,0 +1,61 @@
+IA,Problema,Rodada,S1,S2,S3,S4,L1,L2,L3,F1,F2
+Gemini,Conversão Temp,run1,1,0,1,1,1,0,1,0,1
+Gemini,Conversão Temp,run2,1,0,1,1,1,0,1,0,1
+Gemini,Conversão Temp,run3,1,0,1,1,1,0,1,0,1
+ChatGPT,Conversão Temp,run1,1,0,1,1,1,0,1,0,1
+ChatGPT,Conversão Temp,run2,1,0,1,1,1,0,1,0,1
+ChatGPT,Conversão Temp,run3,1,0,1,1,1,0,1,0,1
+Gemini,Fatorial,run1,0,1,1,0,1,1,1,0,1
+Gemini,Fatorial,run2,1,1,1,1,1,1,1,0,1
+Gemini,Fatorial,run3,0,1,1,0,1,1,1,0,1
+ChatGPT,Fatorial,run1,0,1,1,0,1,1,1,0,1
+ChatGPT,Fatorial,run2,1,1,1,0,1,1,1,0,1
+ChatGPT,Fatorial,run3,0,1,1,0,1,1,1,0,1
+Gemini,Fibonacci,run1,1,0,1,1,1,0,1,0,1
+Gemini,Fibonacci,run2,1,0,1,1,1,1,1,0,1
+Gemini,Fibonacci,run3,0,0,1,1,1,0,1,0,1
+ChatGPT,Fibonacci,run1,0,0,1,0,1,0,1,0,1
+ChatGPT,Fibonacci,run2,1,0,1,0,1,0,1,0,1
+ChatGPT,Fibonacci,run3,0,0,1,0,1,0,1,0,1
+Gemini,Maior/Menor,run1,1,0,1,0,1,0,1,0,1
+Gemini,Maior/Menor,run2,1,0,1,0,1,0,1,0,1
+Gemini,Maior/Menor,run3,1,0,1,0,1,0,1,0,1
+ChatGPT,Maior/Menor,run1,0,0,1,0,1,0,1,0,1
+ChatGPT,Maior/Menor,run2,0,0,1,0,1,0,1,0,1
+ChatGPT,Maior/Menor,run3,0,0,1,0,1,0,1,0,1
+Gemini,Média Aluno,run1,1,0,1,1,1,0,1,0,1
+Gemini,Média Aluno,run2,1,0,1,1,1,0,1,0,1
+Gemini,Média Aluno,run3,1,0,1,1,1,0,1,0,1
+ChatGPT,Média Aluno,run1,1,0,1,1,1,0,1,0,1
+ChatGPT,Média Aluno,run2,1,0,1,1,1,0,1,0,1
+ChatGPT,Média Aluno,run3,1,0,1,0,1,0,1,0,1
+Gemini,Ordenação,run1,1,1,1,1,1,1,1,0,1
+Gemini,Ordenação,run2,1,0,1,1,1,1,1,0,1
+Gemini,Ordenação,run3,1,0,1,1,1,1,1,0,1
+ChatGPT,Ordenação,run1,1,0,1,1,1,1,1,0,1
+ChatGPT,Ordenação,run2,1,0,1,1,1,1,1,0,1
+ChatGPT,Ordenação,run3,1,0,1,1,1,1,1,0,1
+Gemini,Vogais,run1,1,0,1,1,1,0,1,0,1
+Gemini,Vogais,run2,1,0,1,1,1,0,1,0,1
+Gemini,Vogais,run3,1,0,1,1,1,0,1,0,1
+ChatGPT,Vogais,run1,1,0,1,1,1,0,1,0,1
+ChatGPT,Vogais,run2,1,0,1,1,1,0,1,0,1
+ChatGPT,Vogais,run3,1,0,1,1,1,0,1,0,1
+Gemini,Palíndromo,run1,1,1,1,1,1,1,1,0,1
+Gemini,Palíndromo,run2,1,1,1,1,1,1,1,0,1
+Gemini,Palíndromo,run3,1,1,1,1,1,1,1,0,1
+ChatGPT,Palíndromo,run1,0,1,1,0,1,1,1,0,1
+ChatGPT,Palíndromo,run2,0,1,1,1,1,1,1,0,1
+ChatGPT,Palíndromo,run3,0,1,1,1,1,1,1,0,1
+Gemini,Número Primo,run1,1,0,1,1,1,0,1,0,1
+Gemini,Número Primo,run2,1,0,1,1,1,0,1,0,1
+Gemini,Número Primo,run3,1,0,1,1,1,0,1,0,1
+ChatGPT,Número Primo,run1,1,0,1,1,1,0,1,0,1
+ChatGPT,Número Primo,run2,1,0,1,1,1,0,1,0,1
+ChatGPT,Número Primo,run3,0,0,1,1,1,0,1,0,1
+Gemini,Tabuada,run1,1,0,1,1,1,0,1,0,1
+Gemini,Tabuada,run2,1,0,1,1,1,0,1,0,1
+Gemini,Tabuada,run3,1,0,1,1,1,0,1,0,1
+ChatGPT,Tabuada,run1,1,0,1,1,1,0,1,0,1
+ChatGPT,Tabuada,run2,1,0,1,1,1,0,1,0,1
+ChatGPT,Tabuada,run3,1,0,1,1,1,0,1,0,1
